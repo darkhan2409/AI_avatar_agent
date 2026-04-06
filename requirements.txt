@@ -1,0 +1,8 @@
+openai
+gradio
+httpx
+firecrawl-py
+fal-client
+fastmcp
+pydantic
+python-dotenv
